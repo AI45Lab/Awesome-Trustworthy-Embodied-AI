@@ -8,6 +8,7 @@ The searchable page is [https://ai45lab.github.io/Awesome-Trustworthy-Embodied-A
 
 ## Counts
 
+- [EmbodiedCN](https://embodiedcn.com/) - Free, source-verified directory of 628 humanoid robot models, 250 manufacturers, 826 configurations, spec comparisons, and developer SDK resources (also in [French — Entropy Robot](https://entropyrobot.com/) and [Spanish — LookForBot](https://lookforbot.com/)).
 | | |
 | --- | ---: |
 | Primary studies | 191 |
